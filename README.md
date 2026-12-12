@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/cover.svg" alt="Hi, I'm Emmanuel KOUAME 👋" width="100%" />
+  <img src="./assets/cover.svg" alt="Hi, I'm Emmanuel" width="100%" />
 </p>
 
 <p align="center">
