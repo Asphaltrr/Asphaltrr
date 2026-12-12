@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/📍_Abidjan-Côte_d'Ivoire-3FB950?style=flat-square" />
+  <img src="https://img.shields.io/badge/Abidjan-3FB950?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzIDIiPjxyZWN0IHdpZHRoPSIxIiBoZWlnaHQ9IjIiIGZpbGw9IiNGNzdGMDAiLz48cmVjdCB4PSIxIiB3aWR0aD0iMSIgaGVpZ2h0PSIyIiBmaWxsPSIjRkZGRkZGIi8+PHJlY3QgeD0iMiIgd2lkdGg9IjEiIGhlaWdodD0iMiIgZmlsbD0iIzAwOUU2MCIvPjwvc3ZnPg==" alt="Abidjan, Côte d'Ivoire" />
   <img src="https://img.shields.io/badge/🎓_MSc-Big_Data_&_AI_(ESTIA)-2EA043?style=flat-square" />
   <img src="https://img.shields.io/badge/🔥_Contributions-5200+-238636?style=flat-square" />
   <img src="https://img.shields.io/badge/🌍_Languages-FR_|_EN-1A7F37?style=flat-square" />
@@ -124,6 +124,12 @@
 <p align="center">
   <a href="mailto:chrishinemanu@gmail.com">
     <img src="https://img.shields.io/badge/Email-chrishinemanu%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/emmanuel-kouame-93b077253/">
+    <img src="https://img.shields.io/badge/LinkedIn-Emmanuel_KOUAME-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://wa.me/2250768790582">
+    <img src="https://img.shields.io/badge/WhatsApp-%2B225_07_68_79_05_82-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
   </a>
 </p>
 
