@@ -15,7 +15,6 @@
 
 **Data Engineer** with **5 years of experience in software engineering**, **4 years in AI**, **4 years in geodata** and **3 years in cybersecurity**. I design and build **scalable, secure data architectures**, end to end: ingestion, orchestration, storage, modeling and serving, plus the APIs and web apps that put the data to use.
 
-🏆 **ADW 2024 Hackathon winner**: raw-material traceability with AI, IoT, Blockchain and Big Data.
 
 > *"Make it exist first, make it good later."* That's the motto hanging above my desk.
 
