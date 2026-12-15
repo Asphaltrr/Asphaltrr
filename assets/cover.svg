@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 1081" width="1600" height="1081">
-  <title>Hi, I'm Emmanuel KOUAME</title>
+  <title>Hi, I'm Emmanuel</title>
   <style>
     .photo { transform-box: fill-box; transform-origin: 55% 40%; animation: kenburns 18s ease-in-out infinite alternate; }
     @keyframes kenburns { from { transform: scale(1); } to { transform: scale(1.09) translate(-1%, 1%); } }
@@ -49,7 +49,7 @@
     <rect class="glow" width="1600" height="1081" fill="url(#led)"/>
     <rect width="1600" height="1081" fill="url(#fade)"/>
     <rect class="bar" x="70" y="868" width="120" height="8" rx="4"/>
-    <text class="title" x="70" y="966">Hi, I'm Emmanuel KOUAME <tspan class="wave">&#x1F44B;</tspan></text>
+    <text class="title" x="70" y="966">Hi, I'm Emmanuel</text>
     <text class="sub l1" x="72" y="1030">DATA &#183; SOFTWARE &#183; AI &#183; CYBERSECURITY</text>
     <text class="sub l2" x="72" y="1030">SCALABLE &amp; SECURE DATA ARCHITECTURES</text>
     <text class="sub l3" x="72" y="1030">ETL/ELT &#183; DAGSTER &#183; DLT &#183; DBT &#183; CLICKHOUSE</text>
